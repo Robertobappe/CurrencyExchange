@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #163300; /* Verde escuro característico */
+    color: #ffffff;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: transparent;
+}
+
+.logo img {
+    height: 24px;
+}
+
+.nav-links a {
+    color: #9FE870; /* Verde limão */
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 14px;
+}
+
+.nav-actions a {
+    color: white;
+    text-decoration: none;
+}
+
+.btn-register {
+    background-color: #9FE870;
+    color: #163300;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    text-align: center;
+    padding-top: 60px;
+}
+
+.hero-content h1 {
+    font-size: 72px; /* Título bem grande */
+    font-weight: 900;
+    color: #9FE870;
+    line-height: 1;
+    letter-spacing: -3px;
+    margin-bottom: 30px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    line-height: 1.4;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    color: #f0f0f0;
+}
+
+.btn-cta {
+    background-color: #9FE870;
+    color: #163300;
+    border: none;
+    padding: 18px 45px;
+    border-radius: 40px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-cta:hover {
+    transform: scale(1.05);
+}
+
+/* --- IMAGEM E CARD FLUTUANTE --- */
+.hero-image {
+    margin-top: 60px;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.image-container {
+    position: relative;
+    width: 80%;
+    max-width: 1000px;
+}
+
+.image-container img {
+    width: 100%;
+    border-radius: 24px 24px 0 0;
+    object-fit: cover;
+}
+
+.floating-card {
+    position: absolute;
+    bottom: -30px;
+    right: 20px;
+    background-color: #9FE870;
+    padding: 30px 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.floating-card img {
+    height: 35px;
+    width: auto;
+}
